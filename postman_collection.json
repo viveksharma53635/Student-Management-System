@@ -1,0 +1,91 @@
+{
+  "info": {
+    "name": "Student Management System API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create Student",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "http://localhost:5000/api/students",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"first_name\": \"Amit\",\n  \"last_name\": \"Sharma\",\n  \"email\": \"amit@example.com\",\n  \"phone\": \"9876543210\",\n  \"dob\": \"2002-05-14\",\n  \"course\": \"Computer Science\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Get Students",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5000/api/students"
+      }
+    },
+    {
+      "name": "Get Student By Id",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5000/api/students/1"
+      }
+    },
+    {
+      "name": "Update Student",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "http://localhost:5000/api/students/1",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"first_name\": \"Amit\",\n  \"last_name\": \"Verma\",\n  \"email\": \"amit@example.com\",\n  \"phone\": \"9876543210\",\n  \"dob\": \"2002-05-14\",\n  \"course\": \"Information Technology\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Delete Student",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:5000/api/students/1"
+      }
+    },
+    {
+      "name": "Create Mark",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "http://localhost:5000/api/marks",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"student_id\": 1,\n  \"subject\": \"Mathematics\",\n  \"marks\": 88\n}"
+        }
+      }
+    },
+    {
+      "name": "Get Marks",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5000/api/marks"
+      }
+    },
+    {
+      "name": "Update Mark",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "http://localhost:5000/api/marks/1",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"student_id\": 1,\n  \"subject\": \"Mathematics\",\n  \"marks\": 92\n}"
+        }
+      }
+    },
+    {
+      "name": "Delete Mark",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:5000/api/marks/1"
+      }
+    }
+  ]
+}
